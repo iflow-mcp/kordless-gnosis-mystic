@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "gnosis-mystic"
+name = "iflow-mcp_kordless-gnosis-mystic"
 dynamic = ["version"]
 description = "Advanced Python Function Debugging with MCP Integration"
 readme = "README.md"
@@ -107,6 +107,7 @@ Repository = "https://github.com/gnosis/gnosis-mystic"
 "Bug Tracker" = "https://github.com/gnosis/gnosis-mystic/issues"
 
 [project.scripts]
+iflow-mcp-server = "mystic_mcp_standalone:main"
 mystic = "mystic.cli:cli"
 gnosis-mystic = "mystic.cli:cli"
 
